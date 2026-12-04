@@ -6,9 +6,9 @@ breadcrumb-title: Notas de versão centrais
 user-guide-description: Saiba mais sobre novos recursos, correções e avisos importantes sobre a Adobe Experience Cloud e a Experience Platform.
 user-guide-url: https://www.adobe.com/br
 color: red
-source-git-commit: 06b54e22fdb841bcb4c6ecaf50336786e43839fd
+source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
-source-wordcount: '130'
+source-wordcount: '132'
 ht-degree: 91%
 ---
 
@@ -18,6 +18,7 @@ ht-degree: 91%
 + {hide-from-toc}[Notas de versão do Adobe System Status](system-status-release-notes.md)
 + Notas de versão anteriores {#previous}
   + 2026 {#2026}
+    + [Novembro de 2026](c-legacy-releases/2026/11082026.md)
     + [outubro de 2026](c-legacy-releases/2026/10152026.md)
     + [Setembro de 2026](c-legacy-releases/2026/09112026.md)
     + [agosto de 2026](c-legacy-releases/2026/08142026.md)
