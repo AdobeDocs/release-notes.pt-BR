@@ -3,19 +3,19 @@ title: Notas de versão centrais
 description: Encontre links para as notas de versão do aplicativo Experience Cloud. Assista a novos tutoriais em vídeo, leia artigos de suporte e localize recursos de autoajuda no Experience League.
 doc-type: release notes
 last-update: December 2026
-last-substantial-update: 2026-12-16
+last-substantial-update: 2026-12-17
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8c7d3bfff3cf0f0996ddf41f7727fb75bc3b5526
+source-git-commit: e1600088a9e2e8b092207dc180c7aa4e0b827597
 workflow-type: tm+mt
-source-wordcount: '39939'
+source-wordcount: '39989'
 ht-degree: 10%
 ---
 # Notas de versão centrais do [!DNL CX Enterprise] — dezembro de 2026 {#top}
 
 Esta página ajuda a encontrar os mais recentes:
 
-* [Notas de versão](#application-release-notes) - um resumo de todos os aplicativos [!DNL CX Enterprise] (atualizado em **16 de dezembro de 2026**)
+* [Notas de versão](#application-release-notes) - um resumo de todos os aplicativos [!DNL CX Enterprise] (atualizado em **17 de dezembro de 2026**)
 * [Últimos vídeos e artigos de suporte](#articles) por aplicativo
 
 Para localizar e se inscrever em eventos, visite [Eventos da Experience League](https://experienceleague.adobe.com/pt-br/events).
@@ -30,10 +30,11 @@ A tabela a seguir é atualizada com frequência. Ele mostra as atualizações de
 
 **Importante:** esta tabela não deve ser uma fonte completa de informações sobre a versão. Alguns aplicativos são lançados semanalmente. Verifique a página de notas de versão de cada aplicativo com frequência para obter detalhes completos sobre a versão.
 
-Última atualização: **16 de dezembro de 2026**
+Última atualização: **17 de dezembro de 2026**
 
 | Data de lançamento | Aplicativo | URL de notas de versão | Novidades |
 | ------------- | ------------- | ------------- | ------------- |
+| 15 de dezembro de 2026 | **[!DNL Adobe Analytics]** | Notas de versão da [[!DNL Analytics] &#x200B;](https://experienceleague.adobe.com/pt-br/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>**Dados DMA em feeds de dados:** a partir de 31 de março de 2027, `geo_dma` e `m_geo_dma` permanecem em arquivos de feed de dados, mas são preenchidos apenas para organizações com um contrato de licenciamento da Nielsen; caso contrário, eles contêm cadeias de caracteres vazias (15 de dezembro)</li></ul>[Tutoriais e artigos de suporte](#tutorials-analytics) |
 | 14 de dezembro de 2026 | **[!DNL Adobe Workfront Fusion]** | [Atividade de lançamento do Adobe Workfront Fusion](https://experienceleague.adobe.com/pt-br/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>Conector do Acrobat Analyzer para extrair valores e verificar o status do processamento de documentos</li><li>Conexão de código de autorização OAuth 2.0 para o Veeva Vault</li><li>Conector do Agente Copilot do GitHub</li><li>Configurações do Cenário Designer, layouts pessoais, favoritos e notas de tela</li></ul>[Tutoriais e artigos de suporte](#tutorials-workfront) |
 | 11 de dezembro de 2026 | **[!DNL Adobe Target]** | Notas de versão da [[!DNL Adobe Target] &#x200B;](https://experienceleague.adobe.com/pt-br/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [Prioridades acionáveis](https://experienceleague.adobe.com/pt-br/docs/target/using/activities/actionable-priorities): centralizar decisões de conta, ações de teste ao vivo, locais de alto tráfego, recursos de personalização não utilizados e públicos não utilizados (11 de dezembro)</li><li>**26.12.2:** os banners de status de atividade do AI Insights mostram status de teste, recomendação e aviso para atividades A/B manuais qualificadas (11 de dezembro)</li><li>**26.12.2:** melhorou o diagnóstico de carregamento de feed do Recommendations, incluindo uma conexão de teste, motivos de item com falha, histórico de carregamento e ajuda do [!DNL Coworker] (11 de dezembro)</li><li>**26.12.2:** correção da sobreposição de detalhes do segmento no painel lateral dos relatórios de segmento automatizados (11 de dezembro)</li><li>**26.12.1:** Faça uma pergunta no menu [!DNL Coworker] sobre cada público na biblioteca de Públicos-alvo e cada oferta de código na biblioteca de Ofertas</li><li>**26.11.1:** [!DNL Coworker] pontos de entrada na lista de Atividades: um botão Revisar meus testes ao vivo e um menu Perguntar [!DNL Coworker] em cada atividade</li></ul>[Tutoriais e artigos de suporte](#tutorials-target) |
 | 10 de dezembro de 2026 | **[!DNL Adobe Experience Manager]as a Cloud Service** | [Notas de versão atuais do Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>**2026.12.0:** a extensão de navegador AEM Content Advisor fica disponível para inserir ativos e representações do Dynamic Media em aplicativos de criação compatíveis</li><li>**2026.12.0:** [!DNL CX Enterprise Coworker] pode investigar falhas de publicação e replicação e recomendar ações corretivas</li><li>**O Assets:** Digital Rights Management alimentado por IA está com Disponibilidade Limitada para clientes selecionados da América do Norte; a remoção em segundo plano fica disponível por meio de uma habilidade beta do Colaborador</li><li>**Forms:** criação de Comunicações interativas em linguagem natural; os autores podem criar modelos e fragmentos XDP no Forms Manager e editá-los no Editor de Comunicações Interativas</li><li>**Foundation:** suporte a Java 25, endereços IP de CDN gerenciados pela Adobe adicionais, OpenTelemetry para APM e atualizações para encaminhamento de logs CDN e APIs Java obsoletas</li></ul>[Tutoriais e artigos de suporte](#tutorials-aem) |
@@ -879,7 +880,7 @@ Veja os tutoriais e os artigos de suporte mais recentes da Experience League.
 
 | Publicado | Aplicativos | Nome | Tipo | Descrição |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Dezembro de 2026 | [!DNL Journey Optimizer] | [Introdução ao Adobe Journey Optimizer Loyalty para profissionais de marketing](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | Curso | Saiba como configurar e iniciar desafios de fidelidade personalizados de IA, criar conteúdo e jornadas e medir o desempenho do desafio com relatórios e insights de fidelidade. |
+| Dezembro de 2026 | [!DNL Journey Optimizer] | [Introdução ao Adobe Journey Optimizer Loyalty para profissionais de marketing](https://experienceleague.adobe.com/pt-br/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | Curso | Saiba como configurar e iniciar desafios de fidelidade personalizados de IA, criar conteúdo e jornadas e medir o desempenho do desafio com relatórios e insights de fidelidade. |
 | Novembro de 2026 | [!DNL Journey Optimizer] | [Assistente de IA para visão geral da geração de conteúdo](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | Vídeo | Saiba como o Assistente de IA para geração de conteúdo ajuda os profissionais de marketing, sugerindo proativamente variações de conteúdo para texto e imagens. |
 | Novembro de 2026 | [!DNL Journey Optimizer] | [Introdução à criação de uma jornada](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | Vídeo | Aprenda os conceitos básicos para criar uma jornada na tela de jornada. Atualizado para a interface atual. |
 | Novembro de 2026 | [!DNL Journey Optimizer] | [Funções e a interface de usuário](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | Vídeo | Saiba como navegar no [!DNL Journey Optimizer], entender as quatro principais funções de usuário e encontrar as ferramentas e configurações relevantes para sua função, incluindo como organizações, sandboxes e permissões moldam seu espaço de trabalho. |
